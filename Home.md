@@ -1,1 +1,7 @@
-Welcome to the cloud-client wiki!
+This project hosts the source code and documentation for the GATE Cloud Java client library and command-line tool. 
+
+More information is available on
+
+ - [the Java client library usage guide](Client-Library-Usage-Guide)
+ - [the Java client library JavaDoc](http://gatenlp.github.io/cloud-client/javadoc/)
+ - [the command-line tool usage guide](Command Line Tool Usage Guide)
