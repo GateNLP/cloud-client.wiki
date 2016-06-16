@@ -5,3 +5,4 @@ More information is available on
  - [the Java client library usage guide](Client-Library-Usage-Guide)
  - [the Java client library JavaDoc](http://gatenlp.github.io/cloud-client/javadoc/)
  - [the command-line tool usage guide](Command Line Tool Usage Guide)
+ - [GATE plugin for the online API](Gate Plugin)
