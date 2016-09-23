@@ -9,14 +9,14 @@ Binaries are made available in a public Maven repository at http://repo.gate.ac.
     <dependency>
       <groupId>uk.ac.gate</groupId>
       <artifactId>gate-cloud-client</artifactId>
-      <version>1.0</version> 
+      <version>1.0.1</version> 
     </dependency>
 
 If you do not use a dependency manager then you can download a zip file with the library and all its dependencies:
 
-- [gate-cloud-client-1.0-dist.zip](http://downloads.gate.ac.uk/cloud/gate-cloud-client-1.0-dist.zip) (1.2MB)
+- [gate-cloud-client-1.0.1-dist.zip](http://downloads.gate.ac.uk/cloud/gate-cloud-client-1.0.1-dist.zip) (1.2MB)
 
-To download the source and build the library yourself, either clone it using `git` or you can download a [source bundle of the latest release](https://github.com/GateNLP/cloud-client/releases/tag/1.0) in TAR or ZIP format.
+To download the source and build the library yourself, either clone it using `git` or you can download a [source bundle of the latest release](https://github.com/GateNLP/cloud-client/releases/tag/1.0.1) in TAR or ZIP format.
 
 # Main entry points
 
