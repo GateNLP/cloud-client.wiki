@@ -2,9 +2,9 @@ This plugin provides a PR that can call a GATE Cloud service as part of a pipeli
 
 ## Getting the plugin
 
-The GATE Cloud plugin is available via the GATE Developer plugin manager, from the "additional plugins from the GATE team" plugin repository.  Set a user plugin directory and enable this repository via the "configuration" tab in the plugin manager, then select the "GateCloudClient" plugin from the "available to install" tab.
+For GATE 8.5 and later, release versions of the plugin are published to the Central Repository in the normal way, and can be loaded into GATE using the group ID `uk.ac.gate.plugins`, artifact ID `gate-cloud-plugin` and the appropriate version number (the latest release is `1.1`).  For the latest development code, run `mvn install` in the root of the GATE Cloud client source tree, which will build snapshot versions of the client library and plugin and install them into your local Maven repository, from where GATE can load them as normal.
 
-Alternatively, to build from source, run `mvn install` in the root of the GATE Cloud client source tree.  This will build the client library and the GATE plugin, creating a directory `gate-plugin/target/gate-cloud-plugin` which can be loaded as a CREOLE plugin in GATE Developer.
+In GATE 8.4.1 and earlier, use the "additional plugins from the GATE team" plugin repository.  Set a user plugin directory and enable this repository via the "configuration" tab in the plugin manager, then select the "GateCloudClient" plugin from the "available to install" tab.
 
 ## Using the GATE Cloud client PR
 

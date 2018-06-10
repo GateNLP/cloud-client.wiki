@@ -2,9 +2,9 @@ We provide a command-line tool for easy access to the GATE Cloud APIs for
 one-off uses or to use in scripts.  The tool is open-source and written in
 Java, and is made available as a single executable JAR file:
 
-- [gate-cloud-cli.jar](http://downloads.gate.ac.uk/cloud/gate-cloud-cli.jar) (1.7MB)
+- [gate-cloud-cli-1.1.jar](https://github.com/GateNLP/cloud-client/releases/download/v1.1/gate-cloud-cli-1.1.jar) (1.5MB)
 
-The tool requires a Java 7 or later JRE to run.
+The tool requires a Java 8 or later JRE to run.
 
 ## Running the tool
 
