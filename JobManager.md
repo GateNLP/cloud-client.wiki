@@ -113,13 +113,13 @@ for(Downloadable res : job.reports()) {
 Alternatively, if you have your own Amazon S3 account you can configure the job to send its output directly there rather than saving it in a data bundle from which you download it.  To do this call [`job.outputToS3`][10] before you start the job.
 
 
-  [1]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/job/JobManager.html
+  [1]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/job/JobManager.html
   [2]: https://cloud.gate.ac.uk/yourAccount/index
-  [3]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/job/JobState.html
+  [3]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/job/JobState.html
   [4]: https://webarchive.jira.com/wiki/display/Heritrix/Heritrix
   [5]: http://aws.amazon.com/s3/
   [7]: http://gate.ac.uk
   [8]: https://dev.twitter.com/docs/entities
   [9]: https://cloud.gate.ac.uk/info/help/job-management-api.html#annotationSelector
-  [10]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/job/Job.html#outputToS3%28java.lang.String,%20java.lang.String,%20java.lang.String%29
+  [10]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/job/Job.html#outputToS3%28java.lang.String,%20java.lang.String,%20java.lang.String%29
   [11]: http://dev.datasift.com/docs/getting-started/data/interaction

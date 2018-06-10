@@ -41,6 +41,6 @@ If the data bundle permits its contents to be directly downloaded, then you can 
 Finally the `DataBundle` class provides methods to rename an existing bundle, and to delete the bundle once it is no longer required.  Note that uploaded data bundles incur monthly storage charges, so it is important to delete them when you no longer require their data.
 
 
-  [1]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/data/DataManager.html
+  [1]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/data/DataManager.html
   [2]: https://cloud.gate.ac.uk/yourAccount/index
   [3]: http://aws.amazon.com/s3/

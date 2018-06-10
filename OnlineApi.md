@@ -40,5 +40,5 @@ System.out.println("Default annotations: " + metadata.defaultAnnotations);
 
 The returned metadata also includes details about the available daily quota and the "cost" of each call, allowing you to estimate how many requests you can make to the service within any 24 hour period.  The exact values for quota and cost are not important, the key is that dividing the quota by the cost will give the number of daily requests you could make to this service (assuming you do not call any other services in the same period - the quota is shared across all GATE Cloud services).
 
-  [1]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/online/OnlineApiManager.html
+  [1]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/online/OnlineApiManager.html
   [2]: https://cloud.gate.ac.uk/yourAccount/index

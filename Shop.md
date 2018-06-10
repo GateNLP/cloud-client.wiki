@@ -28,6 +28,6 @@ Once you have an `Item` you can use the `reserve` methods to reserve one or more
 The `Job` class is discussed in more detail on the [job management page](JobManager#wiki-the-job-class).  If the selected item is not a pipeline (e.g. it is a Mímir server) then the reservation operation will succeed but the `reserve` method will return `null` or an empty list.
 
 
-  [1]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/shop/Shop.html
+  [1]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/shop/Shop.html
   [2]: https://cloud.gate.ac.uk/yourAccount/index
-  [3]: http://gatenlp.github.io/cloud-client/javadoc/uk/ac/gate/cloud/shop/Shop.html#listItems%28java.lang.String...%29
+  [3]: https://javadoc.io/page/uk.ac.gate/gate-cloud-client/latest/uk/ac/gate/cloud/shop/Shop.html#listItems%28java.lang.String...%29
