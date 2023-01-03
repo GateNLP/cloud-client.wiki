@@ -4,19 +4,15 @@ See the [JavaDoc documentation](https://javadoc.io/doc/uk.ac.gate/gate-cloud-cli
 
 # Getting the library
 
-From version 1.1, the client library is published to the Central Repository and can be referenced from there with Maven, Gradle, Ivy, etc.  Earlier versions are in the GATE Team public Maven repository at http://repo.gate.ac.uk/content/groups/public/
+From version 1.1 and later, the client library is published to the Central Repository and can be referenced from there with Maven, Gradle, Ivy, etc.  Earlier versions are in the GATE Team public Maven repository at http://repo.gate.ac.uk/content/groups/public/
 
     <dependency>
       <groupId>uk.ac.gate</groupId>
       <artifactId>gate-cloud-client</artifactId>
-      <version>1.1</version> 
+      <version>1.2</version> 
     </dependency>
 
-If you do not use a dependency manager then you can download a zip file with the library and all its dependencies:
-
-- [gate-cloud-client-1.1-with-dependencies.zip](https://github.com/GateNLP/cloud-client/releases/download/v1.1/gate-cloud-client-1.1-with-dependencies.zip) (1.2MB)
-
-To download the source and build the library yourself, either clone it using `git` or you can download a [source bundle of the latest release](https://github.com/GateNLP/cloud-client/releases/tag/v1.1) in TAR or ZIP format.
+To download the source and build the library yourself, either clone it using `git` or you can download a [source bundle of the latest release](https://github.com/GateNLP/cloud-client/releases/tag/v1.2) in TAR or ZIP format.
 
 # Main entry points
 
