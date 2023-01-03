@@ -31,3 +31,4 @@ Whichever entry point you use, you will need to provide your GATE Cloud API key 
 
     Shop shop = new Shop("GCNxxxxxxxxxx", "<password goes here>");
 
+When creating your API key you must ensure that you enable the relevant permissions for the APIs that you want to use.

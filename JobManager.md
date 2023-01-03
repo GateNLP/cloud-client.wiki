@@ -2,7 +2,7 @@ The class [`uk.ac.gate.cloud.job.JobManager`][1] is the main entry point if you 
 
 ## Creating a client
 
-To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.
+To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.  You will need to enable the "job management" permission for the API key.
 
     JobManager mgr = new JobManager("<key id>", "<password>");
     

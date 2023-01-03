@@ -26,7 +26,8 @@ Configuration
 
 This client requires an API Key to authenticate to the GATE Cloud
 APIs.  You can generate one from your account settings page on
-https://cloud.gate.ac.uk
+https://cloud.gate.ac.uk - ensure you enable the appropriate
+permissions for the API actions you intend to call.
 
 API key id: GCNxxxxxxxxxx
 API key password: 

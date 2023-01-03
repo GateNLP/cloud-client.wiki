@@ -1,11 +1,11 @@
 The class [`uk.ac.gate.cloud.shop.Shop`][1] is the main entry point if you want to
 
-- programmatically browse the pipelines that are available on the GATE Cloud platform or
-- reserve an annotation job based on a specific pipeline.
+- programmatically browse the pipelines and machines that are available on the GATE Cloud platform or
+- reserve an annotation job based on a specific pipeline or a machine of a specific type.
 
 ## Creating a client
 
-To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.
+To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.  You will need to enable the "reserve jobs & servers" permission for the API key.
 
     Shop shop = new Shop("<key id>", "<password>");
 

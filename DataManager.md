@@ -2,7 +2,7 @@ The class [`uk.ac.gate.cloud.data.DataManager`][1] is the main entry point if yo
 
 ## Creating a client
 
-To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.
+To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.  You will need to enable the "read data bundles" and/or "write data bundles" permissions for the API key - "read" permits `listBundles`, `getBundle` and the download of files from a bundle, "write" permits the creation and upload of new bundles as well as operations like "rename" that modify existing bundles.
 
     DataManager mgr = new DataManager("<key id>", "<password>");
     

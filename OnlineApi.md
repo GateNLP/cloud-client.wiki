@@ -2,7 +2,7 @@ The class [`uk.ac.gate.cloud.online.OnlineApiManager`][1] is the main entry poin
 
 ## Creating a client
 
-To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.
+To create a client instance you need your API key ID and password - if you do not have an API key you can generate one from [your account page][2] on the GATE Cloud website.  You will need to enable the "online API" permission for the API key (which should be set by default when creating a new key).
 
     OnlineApiManager mgr = new OnlineApiManager("<key id>", "<password>");
 
