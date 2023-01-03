@@ -2,7 +2,7 @@ We provide a command-line tool for easy access to the GATE Cloud APIs for
 one-off uses or to use in scripts.  The tool is open-source and written in
 Java, and is made available as a single executable JAR file:
 
-- [gate-cloud-cli-1.1.jar](https://github.com/GateNLP/cloud-client/releases/download/v1.1/gate-cloud-cli-1.1.jar) (1.5MB)
+- [gate-cloud-cli-1.2.jar](https://github.com/GateNLP/cloud-client/releases/download/v1.2/gate-cloud-cli-1.2.jar) (3.8MB)
 
 The tool requires a Java 8 or later JRE to run.
 
@@ -29,7 +29,7 @@ APIs.  You can generate one from your account settings page on
 https://cloud.gate.ac.uk - ensure you enable the appropriate
 permissions for the API actions you intend to call.
 
-API key id: GCNxxxxxxxxxx
+API key id: gcnxxxxxxxxxx
 API key password: 
 Writing configuration to /...../client.conf
 Configuration saved successfully.
@@ -37,14 +37,20 @@ Configuration saved successfully.
 
 The password is not echoed to the screen.
 
+## Machine-readable output
+
+Starting with version 1.2, the tool has the option to provide its output in
+JSON for easier scripting and integration with other tools.  To enable this
+simply provide `--json` as the first option, after the JAR file name but before
+the command.
+
 ## Summary of commands
 
 This section is a summary of the most commonly used commands available in the
-tool.  Every command will print a usage message when run without arguments,
-explaining what parameters it requires and what values they may take (with the
-exception of commands that do not require any parameters, namely `list-jobs`
-and `list-items`).  For the full list of _all_ available commands, simply run
-`gate-cloud-cli.jar` with no arguments.
+tool.  The `help` command will display a general help message, and
+`help {command}` provides detailed help for each command including details of
+any parameters required.  For the full list of _all_ available commands, simply
+run `gate-cloud-cli.jar` with no arguments.
 
 ### `list-items`
 
@@ -59,7 +65,7 @@ $ java -jar gate-cloud-cli.jar list-items "English"
 ...
 ```
 
-### `reserve-job`
+### `reserve-job` / `reserve-machine`
 
 Reserve an annotation job based on a particular pipeline.  The pipeline can be
 specified by ID (as returned by `list-jobs`).  A name for the new
@@ -71,6 +77,12 @@ Successfully reserved job.
   ID: 15
 Name: First ANNIE pipeline test
 ```
+
+The same command can reserve items that refer to cloud machines rather than
+pipelines (the alias `reserve-machine` is provided for convenience).  Reserving
+machines is an asynchronous process, so the command cannot immediately return
+you the machine identifier - the new machine should appear in your
+`list-machines` output and your GATE Cloud dashboard shortly.
 
 ### `list-bundles`
 
@@ -143,6 +155,10 @@ the server continuously to display new messages as they appear.
 $ java -jar gate-cloud-cli.jar execution-log 15 -watch
 ```
 
+_Note_: in `--json` mode, the `-watch` option causes the tool to print a stream
+of JSON log messages, one per line, rather than a single well-formed JSON
+array.
+
 ### `job-details`
 
 Information about a specific job.  If the job has finished running this will
@@ -174,6 +190,9 @@ part01.zip-out.zip (file 1 of 2)
 part02.zip-out.zip (file 2 of 2)
 ```
 
+Use `-d` to specify an output location other than the current directory - see
+`help download-bundle` for full details.
+
 ### `download-job-files`
 
 Download supplementary files from a completed job into local files.
@@ -182,4 +201,18 @@ Download supplementary files from a completed job into local files.
 $ java -jar gate-cloud-cli.jar download-job-files 15
 ```
 
+### `list-machines`
 
+List all your cloud machines, optionally filtered by "state".
+
+```
+$ java -jar gate-cloud-cli.jar list-machines
+```
+
+### `start-machine` / `stop-machine`
+
+Start a stopped machine or stop a running one.
+
+```
+$ java -jar gate-cloud-cli.jar start-machine 282
+```
