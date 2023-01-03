@@ -11,7 +11,7 @@ To create a client instance you need your API key ID and password - if you do no
 
 ## Accessing _items_
  
-To get a list of all available shop items you can use the [`listItems()`][3] method.  You can filter the list of pipelines by passing _tag_ values, just as you can when viewing the shop interface on the website.
+To get a list of all available shop items you can use the [`listItems()`][3] method.  You can filter the list of items by passing _tag_ values, just as you can when viewing the shop interface on the website.
 
     List<Item> items = shop.listItems("English");
 
@@ -19,9 +19,9 @@ To fetch a single specific item you can use the `getItem` method, which takes a 
 
     Item item = shop.getItem(2);
     
-## Reserving annotation jobs
+## Reserving annotation jobs & machines
 
-Once you have an `Item` you can use the `reserve` methods to reserve one or more annotation jobs based on that pipeline.
+Once you have an `Item` you can use the `reserve` methods to reserve one or more annotation jobs based on that pipeline or machines of that type, as appropriate.
 
     Job job = item.reserve();
     

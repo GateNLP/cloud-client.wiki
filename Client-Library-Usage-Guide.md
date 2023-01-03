@@ -20,11 +20,12 @@ To download the source and build the library yourself, either clone it using `gi
 
 # Main entry points
 
-There are four main entry points to the GATE Cloud API:
+There are five main entry points to the GATE Cloud API:
 
-- [`Shop`](Shop) for browsing the available pipelines and/or reserving an instance of a specific pipeline to run as a batch annotation job
+- [`Shop`](Shop) for browsing the available pipelines and/or reserving a cloud machine or an instance of a specific pipeline to run as a batch annotation job
 - [`JobManager`](JobManager) for access to jobs that have already been reserved
 - [`DataManager`](DataManager) for access to persistent data bundles
+- [`MachineManager`](MachineManager) to control cloud machines you have previously reserved
 - [`OnlineApiManager`](OnlineApi) for access to the online documnent-at-a-time processing endpoints
 
 Whichever entry point you use, you will need to provide your GATE Cloud API key ID and password as parameters:
